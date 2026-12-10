@@ -7,7 +7,7 @@ var FP_MEDIA = {
       videos: [
         { t: "La bitácora", tipo: "La idea", yt: "" },
         { t: "Séneca", tipo: "Una vida", yt: "" },
-        { t: "Estrena tu diario", tipo: "La práctica", yt: "" } ] } ] },
+        { t: "Estrena tu diario", tipo: "La práctica", yt: "9Ht0od9qLqw" } ] } ] },
   "semana-1": { temas: [
     { n: 1, titulo: "Lo que está en tus manos", mp3: "", podcast: "Qué depende de ti, según Epicteto",
       videos: [
