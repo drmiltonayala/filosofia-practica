@@ -5,7 +5,7 @@ var FP_MEDIA = {
   "semana-0": { temas: [
     { n: 0, titulo: "Bienvenida", mp3: "tema-0.mp3", podcast: "Bienvenida al taller",
       videos: [
-        { t: "La bitácora", tipo: "La idea", yt: "" },
+        { t: "La bitácora", tipo: "La idea", yt: "IcGPwoSlaPQ" },
         { t: "Séneca", tipo: "Una vida", yt: "" },
         { t: "Estrena tu diario", tipo: "La práctica", yt: "9Ht0od9qLqw" } ] } ] },
   "semana-1": { temas: [
