@@ -20,7 +20,7 @@ var FP_MEDIA = {
         { t: "El primer impulso", tipo: "La idea", yt: "JLCIwirCfcY" },
         { t: "Nelson Mandela", tipo: "Una vida", yt: "JbgohrPrmTk" },
         { t: "SABIO por escrito", tipo: "La práctica", yt: "A1cwjxxtGWA" },
-        { t: "Un día sin quejarte", tipo: "El reto", yt: "" } ] } ] },
+        { t: "Un día sin quejarte", tipo: "El reto", yt: "Z--2JE5dxko" } ] } ] },
   "semana-2": { temas: [
     { n: 3, titulo: "El carácter se entrena", mp3: "", podcast: "El carácter es un oficio diario",
       videos: [
