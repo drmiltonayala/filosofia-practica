@@ -6,7 +6,7 @@ var FP_MEDIA = {
     { n: 0, titulo: "Bienvenida", mp3: "tema-0.mp3", podcast: "Bienvenida al taller",
       videos: [
         { t: "La bitácora", tipo: "La idea", yt: "IcGPwoSlaPQ" },
-        { t: "Séneca", tipo: "Una vida", yt: "" },
+        { t: "Séneca", tipo: "Una vida", yt: "TwuBYyPMebk" },
         { t: "Estrena tu diario", tipo: "La práctica", yt: "9Ht0od9qLqw" } ] } ] },
   "semana-1": { temas: [
     { n: 1, titulo: "Lo que está en tus manos", mp3: "", podcast: "Qué depende de ti, según Epicteto",
