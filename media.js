@@ -9,7 +9,7 @@ var FP_MEDIA = {
         { t: "Séneca", tipo: "Una vida", yt: "TwuBYyPMebk" },
         { t: "Estrena tu diario", tipo: "La práctica", yt: "9Ht0od9qLqw" } ] } ] },
   "semana-1": { temas: [
-    { n: 1, titulo: "Lo que está en tus manos", mp3: "", podcast: "Qué depende de ti, según Epicteto",
+    { n: 1, titulo: "Lo que está en tus manos", mp3: "tema-1.mp3", podcast: "Qué depende de ti, según Epicteto",
       videos: [
         { t: "El arquero", tipo: "La idea", yt: "" },
         { t: "Epicteto", tipo: "Una vida", yt: "" },
