@@ -11,7 +11,7 @@ var FP_MEDIA = {
   "semana-1": { temas: [
     { n: 1, titulo: "Lo que está en tus manos", mp3: "tema-1.mp3", podcast: "Qué depende de ti, según Epicteto",
       videos: [
-        { t: "El arquero", tipo: "La idea", yt: "" },
+        { t: "El arquero", tipo: "La idea", yt: "E15QzW0UoUQ" },
         { t: "Epicteto", tipo: "Una vida", yt: "mL8UQ6-cAJA" },
         { t: "Dos columnas", tipo: "La práctica", yt: "" },
         { t: "Un día sin tu transporte de siempre", tipo: "El reto", yt: "" } ] },
