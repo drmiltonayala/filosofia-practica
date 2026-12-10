@@ -57,35 +57,39 @@ var FP_MEDIA = {
 };
 
 (function () {
-  var box = document.querySelector('[data-media]');
-  if (!box) return;
-  var data = FP_MEDIA[box.getAttribute('data-media')];
-  if (!data) return;
+  var semanaBox = document.querySelector('[data-media]');
+  var temaBoxes = document.querySelectorAll('[data-media-tema]');
+  if (!semanaBox && !temaBoxes.length) return;
+  var box = document.body;
+  function buscarTema(n) {
+    for (var k in FP_MEDIA) { var ts = FP_MEDIA[k].temas; for (var i = 0; i < ts.length; i++) if (String(ts[i].n) === String(n)) return ts[i]; }
+    return null;
+  }
 
   var css = document.createElement('style');
   css.textContent = [
     '.fpm{max-width:1120px;margin:0 auto;box-sizing:border-box;padding:64px 24px;display:flex;flex-direction:column;gap:48px}',
-    '.fpm h2{margin:0;font-family:Newsreader,Georgia,serif;font-weight:300;font-size:clamp(30px,4.4vw,48px);line-height:1.1;letter-spacing:-.02em}',
-    '.fpm h3{margin:0;font-family:Newsreader,Georgia,serif;font-weight:400;font-size:24px}',
-    '.fpm .eyebrow{margin:0;font-size:14px;letter-spacing:.08em;text-transform:uppercase;color:#5A6468}',
-    '.fpm .tema{display:flex;flex-direction:column;gap:20px;border-top:1px solid #1D2327;padding-top:20px}',
-    '.fpm .pod{background:#E9EDEA;border-radius:14px;padding:18px;display:flex;flex-direction:column;gap:12px}',
-    '.fpm .pod p{margin:0}',
-    '.fpm audio{width:100%;height:48px}',
-    '.fpm .row{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;font-size:15px;color:#4A5559}',
-    '.fpm .vel{min-height:40px;min-width:52px;border:1px solid #9FB0AC;background:#fff;border-radius:999px;font:inherit;color:#1D2327;cursor:pointer}',
-    '.fpm .vel[aria-pressed=true]{background:#2F4B52;color:#fff;border-color:#2F4B52}',
-    '.fpm .row a{color:#2F4B52;font-weight:500}',
-    '.fpm .aviso{font-size:15px;color:#2F383C;border-left:2px solid #2F4B52;padding-left:12px}',
-    '.fpm .vids{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:16px}',
-    '.fpm .vid{margin:0;display:flex;flex-direction:column;gap:6px}',
-    '.fpm .frame{position:relative;aspect-ratio:9/16;border-radius:12px;overflow:hidden;background:#2F4B52;color:#E8EDEB}',
-    '.fpm .frame button{all:unset;cursor:pointer;position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background-size:cover;background-position:center}',
-    '.fpm .frame button span{width:56px;height:56px;border-radius:50%;background:rgba(29,35,39,.72);display:flex;align-items:center;justify-content:center}',
-    '.fpm .frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}',
-    '.fpm .pronto{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;text-align:center;padding:12px;font-size:14px}',
-    '.fpm figcaption{font-size:15px;line-height:1.35}',
-    '.fpm figcaption small{display:block;color:#5A6468;font-size:13px}'
+    '.fpm h2,.fpm-in h2{margin:0;font-family:Newsreader,Georgia,serif;font-weight:300;font-size:clamp(30px,4.4vw,48px);line-height:1.1;letter-spacing:-.02em}',
+    '.fpm h3,.fpm-in h3{margin:0;font-family:Newsreader,Georgia,serif;font-weight:400;font-size:24px}',
+    '.fpm-in{display:flex;flex-direction:column;gap:16px;margin:8px 0}','.fpm-in .tema{border-top:0;padding-top:0}','.fpm .eyebrow,.fpm-in .eyebrow{margin:0;font-size:14px;letter-spacing:.08em;text-transform:uppercase;color:#5A6468}',
+    '.fpm .tema,.fpm-in .tema{display:flex;flex-direction:column;gap:20px;border-top:1px solid #1D2327;padding-top:20px}',
+    '.fpm .pod,.fpm-in .pod{background:#E9EDEA;border-radius:14px;padding:18px;display:flex;flex-direction:column;gap:12px}',
+    '.fpm .pod p,.fpm-in .pod p{margin:0}',
+    '.fpm audio,.fpm-in audio{width:100%;height:48px}',
+    '.fpm .row,.fpm-in .row{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;font-size:15px;color:#4A5559}',
+    '.fpm .vel,.fpm-in .vel{min-height:40px;min-width:52px;border:1px solid #9FB0AC;background:#fff;border-radius:999px;font:inherit;color:#1D2327;cursor:pointer}',
+    '.fpm .vel[aria-pressed=true],.fpm-in .vel[aria-pressed=true]{background:#2F4B52;color:#fff;border-color:#2F4B52}',
+    '.fpm .row a,.fpm-in .row a{color:#2F4B52;font-weight:500}',
+    '.fpm .aviso,.fpm-in .aviso{font-size:15px;color:#2F383C;border-left:2px solid #2F4B52;padding-left:12px}',
+    '.fpm .vids,.fpm-in .vids{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:16px}',
+    '.fpm .vid,.fpm-in .vid{margin:0;display:flex;flex-direction:column;gap:6px}',
+    '.fpm .frame,.fpm-in .frame{position:relative;aspect-ratio:9/16;border-radius:12px;overflow:hidden;background:#2F4B52;color:#E8EDEB}',
+    '.fpm .frame button,.fpm-in .frame button{all:unset;cursor:pointer;position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background-size:cover;background-position:center}',
+    '.fpm .frame button span,.fpm-in .frame button span{width:56px;height:56px;border-radius:50%;background:rgba(29,35,39,.72);display:flex;align-items:center;justify-content:center}',
+    '.fpm .frame iframe,.fpm-in .frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}',
+    '.fpm .pronto,.fpm-in .pronto{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;text-align:center;padding:12px;font-size:14px}',
+    '.fpm figcaption,.fpm-in figcaption{font-size:15px;line-height:1.35}',
+    '.fpm figcaption small,.fpm-in figcaption small{display:block;color:#5A6468;font-size:13px}'
   ].join('');
   document.head.appendChild(css);
 
@@ -96,10 +100,9 @@ var FP_MEDIA = {
   var ua = navigator.userAgent || '';
   var interno = /Instagram|FBAN|FBAV|FB_IAB|WhatsApp|TikTok|musical_ly|Line\//i.test(ua);
 
-  var html = '<div class="fpm"><div style="display:flex;flex-direction:column;gap:12px">' +
-    '<p class="eyebrow">Escucha y mira</p><h2>El podcast y los videos de la semana</h2></div>';
-  data.temas.forEach(function (t) {
-    html += '<div class="tema"><p class="eyebrow">Tema ' + t.n + '</p><h3>' + esc(t.titulo) + '</h3>';
+  function temaHTML(t, conTitulo) {
+    var html = '<div class="tema">';
+    if (conTitulo) html += '<p class="eyebrow">Tema ' + t.n + '</p><h3>' + esc(t.titulo) + '</h3>';
     html += '<div class="pod"><p style="font-weight:500">Podcast · ' + esc(t.podcast) + '</p>';
     if (t.mp3) {
       html += '<audio controls preload="metadata" data-n="' + t.n + '" data-titulo="' + esc(t.podcast) + '" src="audio/' + esc(t.mp3) + '"></audio>' +
@@ -122,10 +125,22 @@ var FP_MEDIA = {
       }
       html += '</div><figcaption>' + esc(v.t) + '<small>' + esc(v.tipo) + '</small></figcaption></figure>';
     });
-    html += '</div></div>';
+    return html + '</div></div>';
+  }
+
+  if (semanaBox) {
+    var data = FP_MEDIA[semanaBox.getAttribute('data-media')];
+    if (data) {
+      var html = '<div class="fpm"><div style="display:flex;flex-direction:column;gap:12px">' +
+        '<p class="eyebrow">Escucha y mira</p><h2>El podcast y los videos de la semana</h2></div>';
+      data.temas.forEach(function (t) { html += temaHTML(t, data.temas.length > 1); });
+      semanaBox.innerHTML = html + '</div>';
+    }
+  }
+  temaBoxes.forEach(function (el) {
+    var t = buscarTema(el.getAttribute('data-media-tema'));
+    if (t) el.innerHTML = '<div class="fpm-in"><p class="eyebrow" style="margin:0">Escucha y mira</p>' + temaHTML(t, false) + '</div>';
   });
-  html += '</div>';
-  box.innerHTML = html;
 
   // El video carga solo cuando la persona lo toca: así la página abre rápido y no gasta datos.
   box.querySelectorAll('button[data-yt]').forEach(function (b) {
