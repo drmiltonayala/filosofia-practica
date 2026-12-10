@@ -13,7 +13,7 @@ var FP_MEDIA = {
       videos: [
         { t: "El arquero", tipo: "La idea", yt: "E15QzW0UoUQ" },
         { t: "Epicteto", tipo: "Una vida", yt: "mL8UQ6-cAJA" },
-        { t: "Dos columnas", tipo: "La práctica", yt: "" },
+        { t: "Dos columnas", tipo: "La práctica", yt: "s0fTjPzdzOo" },
         { t: "Un día sin tu transporte de siempre", tipo: "El reto", yt: "" } ] },
     { n: 2, titulo: "El instante entre lo que pasa y lo que haces", mp3: "", podcast: "Cómo frenar la ira antes de reaccionar",
       videos: [
