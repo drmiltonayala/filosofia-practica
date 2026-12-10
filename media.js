@@ -24,7 +24,7 @@ var FP_MEDIA = {
   "semana-2": { temas: [
     { n: 3, titulo: "El carácter se entrena", mp3: "", podcast: "El carácter es un oficio diario",
       videos: [
-        { t: "El carácter es un oficio", tipo: "La idea", yt: "" },
+        { t: "El carácter es un oficio", tipo: "La idea", yt: "2Hr7x5kDCd4" },
         { t: "Débora Arango", tipo: "Una vida", yt: "" },
         { t: "Una virtud para hoy", tipo: "La práctica", yt: "" },
         { t: "Treinta segundos de agua fría", tipo: "El reto", yt: "" } ] },
