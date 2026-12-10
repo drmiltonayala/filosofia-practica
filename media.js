@@ -3,7 +3,7 @@
    Para agregar un podcast: sube el MP3 a la carpeta audio/ y escribe su nombre en "mp3". */
 var FP_MEDIA = {
   "semana-0": { temas: [
-    { n: 0, titulo: "Bienvenida", mp3: "", podcast: "Bienvenida al taller",
+    { n: 0, titulo: "Bienvenida", mp3: "tema-0.mp3", podcast: "Bienvenida al taller",
       videos: [
         { t: "La bitácora", tipo: "La idea", yt: "" },
         { t: "Séneca", tipo: "Una vida", yt: "" },
