@@ -105,6 +105,7 @@ input[type=text]{font:inherit;padding:8px 10px;border:1px solid #CBD3D0;min-heig
 <div style="display:flex;flex-direction:column;gap:8px">
 <p style="margin:0">Tu código personal: <span class="code" id="codigo">——</span></p>
 <p class="small" style="margin:0"><b style="font-weight:500;color:#4A5559">Usa el mismo código al inicio y al final.</b> Sirve para comparar tus dos resultados sin pedirte nombre, correo ni teléfono. Así tus respuestas son anónimas: con el código nadie puede saber quién eres, ni siquiera el equipo del taller. Anótalo en tu cuaderno.</p>
+<p id="notaMismo" class="note small" hidden style="margin:0">Este celular o computador ya recuerda tu código del cuestionario inicial, así que no tienes que escribirlo: tus dos resultados quedarán unidos solos.</p>
 <p id="notaFinal" class="note small" hidden style="margin:0">¿Respondiste el cuestionario inicial en otro celular o computador? Escribe abajo el código que anotaste ese día, para que tus dos resultados queden unidos.</p>
 <details class="small" id="otroCodigo"><summary style="cursor:pointer">Ya tengo un código de otro dispositivo</summary>
 <p style="margin:8px 0 0;display:flex;gap:8px;flex-wrap:wrap;align-items:center"><input type="text" id="codigoIn" maxlength="6" aria-label="Tu código" placeholder="ABC123"> <button type="button" class="btn2" id="usarCodigo">Usar este código</button></p>
@@ -210,13 +211,13 @@ var codigo = ls('codigo') || nuevoCodigo(); ls('codigo',codigo);
 var $=function(s){return document.querySelector(s)};
 $('#codigo').textContent=codigo;
 $('#usarCodigo').onclick=function(){var v=($('#codigoIn').value||'').toUpperCase().replace(/[^A-Z0-9]/g,''),m=$('#codigoMsg');if(v.length===6){codigo=v;ls('codigo',v);$('#codigo').textContent=v;m.textContent='Listo: usarás el código '+v+'.';}else{m.textContent='El código tiene 6 letras o números. Revisa el que anotaste.';}};
-function notaFinal(){var r=document.querySelector('input[name=momento]:checked');$('#notaFinal').hidden=!(r&&r.value==='despues'&&!ls('antes'));}
+function notaFinal(){var r=document.querySelector('input[name=momento]:checked'),d=r&&r.value==='despues';$('#notaFinal').hidden=!(d&&!ls('antes'));$('#notaMismo').hidden=!(d&&!!ls('antes'));if(d&&!ls('antes'))$('#otroCodigo').open=true;}
 document.querySelectorAll('input[name=momento]').forEach(function(x){x.addEventListener('change',notaFinal);});
 function dispositivo(){var u=navigator.userAgent||'',ipad=/iPad/.test(u)||(navigator.maxTouchPoints>1&&/Macintosh/.test(u));var tipo=ipad||/Tablet/i.test(u)||(/Android/i.test(u)&&!/Mobile/i.test(u))?'tablet':(/Mobi|iPhone|iPod|Android/i.test(u)?'celular':'computador');var so=/Android/i.test(u)?'Android':(ipad||/iPhone|iPod/.test(u)?'iOS':(/Windows/i.test(u)?'Windows':(/CrOS/.test(u)?'ChromeOS':(/Mac OS X|Macintosh/.test(u)?'Mac':(/Linux/i.test(u)?'Linux':'otro')))));return tipo+' · '+so;}
 if(ENDPOINT) $('#compartirBox').hidden=false;
 
 var q=new URLSearchParams(location.search).get('momento');
-if(q==='antes'||q==='despues'){var r=document.querySelector('input[name=momento][value='+q+']');if(r)r.checked=true;}
+if(q==='antes'||q==='despues'){var r=document.querySelector('input[name=momento][value='+q+']');if(r)r.checked=true;}notaFinal();
 notaFinal();
 
 var NOMBRE={};D.dims.forEach(function(d){NOMBRE[d[0]]=d[1];});
