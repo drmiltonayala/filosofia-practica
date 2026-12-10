@@ -17,7 +17,7 @@ var FP_MEDIA = {
         { t: "Un día sin tu transporte de siempre", tipo: "El reto", yt: "TDA0arv1kNM" } ] },
     { n: 2, titulo: "El instante entre lo que pasa y lo que haces", mp3: "tema-2.mp3", podcast: "Cómo frenar la ira antes de reaccionar",
       videos: [
-        { t: "El primer impulso", tipo: "La idea", yt: "" },
+        { t: "El primer impulso", tipo: "La idea", yt: "JLCIwirCfcY" },
         { t: "Nelson Mandela", tipo: "Una vida", yt: "" },
         { t: "SABIO por escrito", tipo: "La práctica", yt: "" },
         { t: "Un día sin quejarte", tipo: "El reto", yt: "" } ] } ] },
