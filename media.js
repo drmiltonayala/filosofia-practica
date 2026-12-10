@@ -12,7 +12,7 @@ var FP_MEDIA = {
     { n: 1, titulo: "Lo que está en tus manos", mp3: "tema-1.mp3", podcast: "Qué depende de ti, según Epicteto",
       videos: [
         { t: "El arquero", tipo: "La idea", yt: "" },
-        { t: "Epicteto", tipo: "Una vida", yt: "" },
+        { t: "Epicteto", tipo: "Una vida", yt: "mL8UQ6-cAJA" },
         { t: "Dos columnas", tipo: "La práctica", yt: "" },
         { t: "Un día sin tu transporte de siempre", tipo: "El reto", yt: "" } ] },
     { n: 2, titulo: "El instante entre lo que pasa y lo que haces", mp3: "", podcast: "Cómo frenar la ira antes de reaccionar",
