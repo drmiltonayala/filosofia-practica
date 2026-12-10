@@ -18,7 +18,7 @@ var FP_MEDIA = {
     { n: 2, titulo: "El instante entre lo que pasa y lo que haces", mp3: "tema-2.mp3", podcast: "Cómo frenar la ira antes de reaccionar",
       videos: [
         { t: "El primer impulso", tipo: "La idea", yt: "JLCIwirCfcY" },
-        { t: "Nelson Mandela", tipo: "Una vida", yt: "" },
+        { t: "Nelson Mandela", tipo: "Una vida", yt: "JbgohrPrmTk" },
         { t: "SABIO por escrito", tipo: "La práctica", yt: "A1cwjxxtGWA" },
         { t: "Un día sin quejarte", tipo: "El reto", yt: "" } ] } ] },
   "semana-2": { temas: [
