@@ -15,7 +15,7 @@ var FP_MEDIA = {
         { t: "Epicteto", tipo: "Una vida", yt: "mL8UQ6-cAJA" },
         { t: "Dos columnas", tipo: "La práctica", yt: "s0fTjPzdzOo" },
         { t: "Un día sin tu transporte de siempre", tipo: "El reto", yt: "TDA0arv1kNM" } ] },
-    { n: 2, titulo: "El instante entre lo que pasa y lo que haces", mp3: "", podcast: "Cómo frenar la ira antes de reaccionar",
+    { n: 2, titulo: "El instante entre lo que pasa y lo que haces", mp3: "tema-2.mp3", podcast: "Cómo frenar la ira antes de reaccionar",
       videos: [
         { t: "El primer impulso", tipo: "La idea", yt: "" },
         { t: "Nelson Mandela", tipo: "Una vida", yt: "" },
