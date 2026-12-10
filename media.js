@@ -25,7 +25,7 @@ var FP_MEDIA = {
     { n: 3, titulo: "El carácter se entrena", mp3: "", podcast: "El carácter es un oficio diario",
       videos: [
         { t: "El carácter es un oficio", tipo: "La idea", yt: "2Hr7x5kDCd4" },
-        { t: "Débora Arango", tipo: "Una vida", yt: "" },
+        { t: "Débora Arango", tipo: "Una vida", yt: "0FalDN52bkw" },
         { t: "Una virtud para hoy", tipo: "La práctica", yt: "" },
         { t: "Treinta segundos de agua fría", tipo: "El reto", yt: "" } ] },
     { n: 4, titulo: "Cuidarte para poder cuidar", mp3: "", podcast: "Cuidarte primero para cuidar a otros",
