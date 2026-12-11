@@ -45,7 +45,7 @@ var FP_MEDIA = {
       videos: [
         { t: "La meta que se aleja", tipo: "La idea", yt: "rqHUxIUteNE" },
         { t: "Carlos Finlay", tipo: "Una vida", yt: "j0iIEfbiwe0" },
-        { t: "Tres columnas", tipo: "La práctica", yt: "" },
+        { t: "Tres columnas", tipo: "La práctica", yt: "0wkoNw6unSU" },
         { t: "Un día sin compras", tipo: "El reto", yt: "" } ] } ] },
   "semana-4": { temas: [
     { n: 7, titulo: "Tu fórmula para seguir", mp3: "tema-7.mp3", podcast: "Cómo armar tu fórmula al alta",
