@@ -28,7 +28,7 @@ var FP_MEDIA = {
         { t: "Débora Arango", tipo: "Una vida", yt: "0FalDN52bkw" },
         { t: "Una virtud para hoy", tipo: "La práctica", yt: "" },
         { t: "Treinta segundos de agua fría", tipo: "El reto", yt: "" } ] },
-    { n: 4, titulo: "Cuidarte para poder cuidar", mp3: "", podcast: "Cuidarte primero para cuidar a otros",
+    { n: 4, titulo: "Cuidarte para poder cuidar", mp3: "tema-4.mp3", podcast: "Cuidarte primero para cuidar a otros",
       videos: [
         { t: "El corazón se alimenta primero", tipo: "La idea", yt: "" },
         { t: "Héctor Abad Gómez", tipo: "Una vida", yt: "" },
