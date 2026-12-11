@@ -22,7 +22,7 @@ var FP_MEDIA = {
         { t: "SABIO por escrito", tipo: "La práctica", yt: "A1cwjxxtGWA" },
         { t: "Un día sin quejarte", tipo: "El reto", yt: "Z--2JE5dxko" } ] } ] },
   "semana-2": { temas: [
-    { n: 3, titulo: "El carácter se entrena", mp3: "", podcast: "El carácter es un oficio diario",
+    { n: 3, titulo: "El carácter se entrena", mp3: "tema-3.mp3", podcast: "El carácter es un oficio diario",
       videos: [
         { t: "El carácter es un oficio", tipo: "La idea", yt: "2Hr7x5kDCd4" },
         { t: "Débora Arango", tipo: "Una vida", yt: "0FalDN52bkw" },
