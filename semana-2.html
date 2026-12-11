@@ -49,6 +49,7 @@ a:focus-visible,input:focus-visible{outline:2px solid #2F4B52;outline-offset:3px
 <h2 style="margin: 0; font-family: 'Newsreader', Georgia, serif; font-weight: 400; font-size: 28px">Tu semana</h2>
 <p data-progreso style="margin: 0; font-size: 15px; color: #5A6468">Marca lo que vayas completando</p>
 </div>
+<p style="margin: 0; max-width: 720px; font-size: 16px; color: #4A5559">Esta es la lista de chequeo de la semana. Marca cada parte cuando la termines y toca su nombre para ir a esa sección. Las marcas se guardan solo en este navegador y nadie más las ve.</p>
 <div style="display: flex; flex-wrap: wrap; gap: 0 40px">
 <label style="flex: 1 1 300px; min-width: 0; display: flex; align-items: flex-start; gap: 12px; min-height: 44px; box-sizing: border-box; padding: 10px 0; border-top: 1px solid #CBD3D0; cursor: pointer">
 <input type="checkbox" data-k="s2-0" style="flex: 0 0 auto; width: 20px; height: 20px; margin: 3px 0 0; accent-color: #2F4B52">
@@ -56,7 +57,7 @@ a:focus-visible,input:focus-visible{outline:2px solid #2F4B52;outline-offset:3px
 </label>
 <label style="flex: 1 1 300px; min-width: 0; display: flex; align-items: flex-start; gap: 12px; min-height: 44px; box-sizing: border-box; padding: 10px 0; border-top: 1px solid #CBD3D0; cursor: pointer">
 <input type="checkbox" data-k="s2-1" style="flex: 0 0 auto; width: 20px; height: 20px; margin: 3px 0 0; accent-color: #2F4B52">
-<span>Práctica: una virtud para hoy</span>
+<span><a href="#practica-3" style="color: inherit; text-decoration: underline; text-decoration-color: #9FB0AC; text-underline-offset: 3px">Práctica: una virtud para hoy</a></span>
 </label>
 <label style="flex: 1 1 300px; min-width: 0; display: flex; align-items: flex-start; gap: 12px; min-height: 44px; box-sizing: border-box; padding: 10px 0; border-top: 1px solid #CBD3D0; cursor: pointer">
 <input type="checkbox" data-k="s2-3" style="flex: 0 0 auto; width: 20px; height: 20px; margin: 3px 0 0; accent-color: #2F4B52">
@@ -64,15 +65,15 @@ a:focus-visible,input:focus-visible{outline:2px solid #2F4B52;outline-offset:3px
 </label>
 <label style="flex: 1 1 300px; min-width: 0; display: flex; align-items: flex-start; gap: 12px; min-height: 44px; box-sizing: border-box; padding: 10px 0; border-top: 1px solid #CBD3D0; cursor: pointer">
 <input type="checkbox" data-k="s2-4" style="flex: 0 0 auto; width: 20px; height: 20px; margin: 3px 0 0; accent-color: #2F4B52">
-<span>Práctica: acerca un círculo</span>
+<span><a href="#practica-4" style="color: inherit; text-decoration: underline; text-decoration-color: #9FB0AC; text-underline-offset: 3px">Práctica: acerca un círculo</a></span>
 </label>
 <label style="flex: 1 1 300px; min-width: 0; display: flex; align-items: flex-start; gap: 12px; min-height: 44px; box-sizing: border-box; padding: 10px 0; border-top: 1px solid #CBD3D0; cursor: pointer">
 <input type="checkbox" data-k="s2-5" style="flex: 0 0 auto; width: 20px; height: 20px; margin: 3px 0 0; accent-color: #2F4B52">
-<span>Al menos un reto</span>
+<span><a href="#reto" style="color: inherit; text-decoration: underline; text-decoration-color: #9FB0AC; text-underline-offset: 3px">Al menos uno de los dos retos</a></span>
 </label>
 <label style="flex: 1 1 300px; min-width: 0; display: flex; align-items: flex-start; gap: 12px; min-height: 44px; box-sizing: border-box; padding: 10px 0; border-top: 1px solid #CBD3D0; cursor: pointer">
 <input type="checkbox" data-k="s2-6" style="flex: 0 0 auto; width: 20px; height: 20px; margin: 3px 0 0; accent-color: #2F4B52">
-<span>Reflexión del domingo</span>
+<span><a href="#domingo" style="color: inherit; text-decoration: underline; text-decoration-color: #9FB0AC; text-underline-offset: 3px">Reflexión del domingo: qué aprendí y qué práctica conservo</a></span>
 </label>
 </div>
 </div>
@@ -149,12 +150,12 @@ a:focus-visible,input:focus-visible{outline:2px solid #2F4B52;outline-offset:3px
 </div>
 <div style="display: flex; flex-wrap: wrap; gap: 24px">
 <div style="flex: 1 1 300px; min-width: 0; box-sizing: border-box; background: #E9EDEA; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px">
-<p style="margin: 0; font-size: 14px; letter-spacing: 0.08em; text-transform: uppercase; color: #5A6468">La práctica</p>
+<p id="practica-3" style="margin: 0; scroll-margin-top: 32px; font-size: 14px; letter-spacing: 0.08em; text-transform: uppercase; color: #5A6468">La práctica</p>
 <h3 style="margin: 0; font-family: 'Newsreader', Georgia, serif; font-weight: 400; font-size: 24px; line-height: 1.2; font-size: 26px">Una virtud para hoy</h3>
 <p style="margin: 0; color: #2F383C; font-size: 16px">Cada mañana elige una de las cuatro virtudes estoicas: buen juicio, valentía, justicia o templanza. Escribe una situación concreta del día donde la vas a necesitar; por ejemplo, en la reunión, valentía para decir con claridad lo que piensas. En la noche revisa: ¿llegó la ocasión?, ¿qué hiciste?</p>
 </div>
 <div style="flex: 1 1 300px; min-width: 0; box-sizing: border-box; background: #E9EDEA; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px">
-<p style="margin: 0; font-size: 14px; letter-spacing: 0.08em; text-transform: uppercase; color: #5A6468">El reto</p>
+<p id="reto" style="margin: 0; scroll-margin-top: 32px; font-size: 14px; letter-spacing: 0.08em; text-transform: uppercase; color: #5A6468">El reto</p>
 <h3 style="margin: 0; font-family: 'Newsreader', Georgia, serif; font-weight: 400; font-size: 24px; line-height: 1.2; font-size: 26px">Treinta segundos de agua fría</h3>
 <p style="margin: 0; color: #2F383C; font-size: 16px">Termina la ducha con treinta segundos de agua fría y respira con calma. No se trata de sufrir, sino de comprobar que la incomodidad pasa. Versión suave: diez segundos, solo en las piernas. Si tienes una enfermedad del corazón, presión alta, diabetes, embarazo o alguna condición médica delicada, elige otro reto: esperar sin mirar el celular.</p>
 </div>
@@ -235,7 +236,7 @@ a:focus-visible,input:focus-visible{outline:2px solid #2F4B52;outline-offset:3px
 </div>
 <div style="display: flex; flex-wrap: wrap; gap: 24px">
 <div style="flex: 1 1 300px; min-width: 0; box-sizing: border-box; background: #E9EDEA; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px">
-<p style="margin: 0; font-size: 14px; letter-spacing: 0.08em; text-transform: uppercase; color: #5A6468">La práctica</p>
+<p id="practica-4" style="margin: 0; scroll-margin-top: 32px; font-size: 14px; letter-spacing: 0.08em; text-transform: uppercase; color: #5A6468">La práctica</p>
 <h3 style="margin: 0; font-family: 'Newsreader', Georgia, serif; font-weight: 400; font-size: 24px; line-height: 1.2; font-size: 26px">Acerca un círculo</h3>
 <p style="margin: 0; color: #2F383C; font-size: 16px">Dibuja un punto en tu cuaderno: ahí estás tú. Alrededor, traza anillos para tu familia, tus amigos, tus vecinos, tu ciudad y la humanidad, y escribe nombres en cada uno. Elige a una persona de un anillo lejano y trátala hoy como si estuviera uno más cerca: un saludo por su nombre, una llamada, un favor. Versión suave: sin cuaderno, solo pregúntale hoy su nombre a alguien con quien te cruzas a diario.</p>
 </div>
@@ -255,6 +256,7 @@ a:focus-visible,input:focus-visible{outline:2px solid #2F4B52;outline-offset:3px
 <p style="margin: 0; font-size: 14px; letter-spacing: 0.08em; text-transform: uppercase; color: #DCE5E3">Todos los días</p>
 <h2 style="margin: 0; font-family: 'Newsreader', Georgia, serif; font-weight: 300; font-size: clamp(32px, 4.6vw, 52px); line-height: 1.1; letter-spacing: -0.02em; text-wrap: balance">Tu diario esta semana</h2>
 </div>
+<p id="domingo" style="margin: 0; scroll-margin-top: 150px; max-width: 680px; font-size: 17px; color: #DCE5E3"><b style="font-weight: 500; color: #FFFFFF">El domingo</b>, una página más: qué aprendí esta semana y qué práctica conservo.</p>
 <div style="display: flex; flex-wrap: wrap; gap: 40px 72px">
 <div style="flex: 1 1 320px; min-width: 0; display: flex; flex-direction: column; gap: 12px">
 <h3 style="margin: 0; font-family: 'Newsreader', Georgia, serif; font-weight: 400; font-size: 26px">En la mañana</h3>

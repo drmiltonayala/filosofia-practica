@@ -49,6 +49,7 @@ a:focus-visible,input:focus-visible{outline:2px solid #2F4B52;outline-offset:3px
 <h2 style="margin: 0; font-family: 'Newsreader', Georgia, serif; font-weight: 400; font-size: 28px">Tu semana</h2>
 <p data-progreso style="margin: 0; font-size: 15px; color: #5A6468">Marca lo que vayas completando</p>
 </div>
+<p style="margin: 0; max-width: 720px; font-size: 16px; color: #4A5559">Esta es la lista de chequeo de la semana. Marca cada parte cuando la termines y toca su nombre para ir a esa sección. Las marcas se guardan solo en este navegador y nadie más las ve.</p>
 <div style="display: flex; flex-wrap: wrap; gap: 0 40px">
 <label style="flex: 1 1 300px; min-width: 0; display: flex; align-items: flex-start; gap: 12px; min-height: 44px; box-sizing: border-box; padding: 10px 0; border-top: 1px solid #CBD3D0; cursor: pointer">
 <input type="checkbox" data-k="s4-0" style="flex: 0 0 auto; width: 20px; height: 20px; margin: 3px 0 0; accent-color: #2F4B52">
@@ -56,19 +57,19 @@ a:focus-visible,input:focus-visible{outline:2px solid #2F4B52;outline-offset:3px
 </label>
 <label style="flex: 1 1 300px; min-width: 0; display: flex; align-items: flex-start; gap: 12px; min-height: 44px; box-sizing: border-box; padding: 10px 0; border-top: 1px solid #CBD3D0; cursor: pointer">
 <input type="checkbox" data-k="s4-1" style="flex: 0 0 auto; width: 20px; height: 20px; margin: 3px 0 0; accent-color: #2F4B52">
-<span>Releer mi diario de estas semanas</span>
+<span><a href="#releer" style="color: inherit; text-decoration: underline; text-decoration-color: #9FB0AC; text-underline-offset: 3px">Releer mi diario de estas semanas</a></span>
 </label>
 <label style="flex: 1 1 300px; min-width: 0; display: flex; align-items: flex-start; gap: 12px; min-height: 44px; box-sizing: border-box; padding: 10px 0; border-top: 1px solid #CBD3D0; cursor: pointer">
 <input type="checkbox" data-k="s4-2" style="flex: 0 0 auto; width: 20px; height: 20px; margin: 3px 0 0; accent-color: #2F4B52">
-<span>Escribir mi fórmula</span>
+<span><a href="#formula" style="color: inherit; text-decoration: underline; text-decoration-color: #9FB0AC; text-underline-offset: 3px">Escribir mi fórmula</a></span>
 </label>
 <label style="flex: 1 1 300px; min-width: 0; display: flex; align-items: flex-start; gap: 12px; min-height: 44px; box-sizing: border-box; padding: 10px 0; border-top: 1px solid #CBD3D0; cursor: pointer">
 <input type="checkbox" data-k="s4-3" style="flex: 0 0 auto; width: 20px; height: 20px; margin: 3px 0 0; accent-color: #2F4B52">
-<span>Elegir mi reto del mes</span>
+<span><a href="#reto" style="color: inherit; text-decoration: underline; text-decoration-color: #9FB0AC; text-underline-offset: 3px">Elegir mi reto del mes</a></span>
 </label>
 <label style="flex: 1 1 300px; min-width: 0; display: flex; align-items: flex-start; gap: 12px; min-height: 44px; box-sizing: border-box; padding: 10px 0; border-top: 1px solid #CBD3D0; cursor: pointer">
 <input type="checkbox" data-k="s4-5" style="flex: 0 0 auto; width: 20px; height: 20px; margin: 3px 0 0; accent-color: #2F4B52">
-<span>Responder el cuestionario final</span>
+<span><a href="evaluacion.html?momento=despues" style="color: inherit; text-decoration: underline; text-decoration-color: #9FB0AC; text-underline-offset: 3px">Responder el cuestionario final</a></span>
 </label>
 </div>
 </div>
@@ -142,12 +143,12 @@ a:focus-visible,input:focus-visible{outline:2px solid #2F4B52;outline-offset:3px
 </div>
 <div style="display: flex; flex-wrap: wrap; gap: 24px">
 <div style="flex: 1 1 300px; min-width: 0; box-sizing: border-box; background: #E9EDEA; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px">
-<p style="margin: 0; font-size: 14px; letter-spacing: 0.08em; text-transform: uppercase; color: #5A6468">La práctica</p>
+<p id="formula" style="margin: 0; scroll-margin-top: 32px; font-size: 14px; letter-spacing: 0.08em; text-transform: uppercase; color: #5A6468">La práctica</p>
 <h3 style="margin: 0; font-family: 'Newsreader', Georgia, serif; font-weight: 400; font-size: 24px; line-height: 1.2; font-size: 26px">Escribe tu fórmula</h3>
 <p style="margin: 0; color: #2F383C; font-size: 16px">En una hoja: las dos o tres prácticas que conservas; cuándo, dónde y por cuánto tiempo harás cada una; y qué harás el día que falles, como «al día siguiente retomo con una sola pregunta: ¿qué puedo hacer mejor hoy?». Ponle fecha a una revisión dentro de un mes. Versión suave: una sola práctica y su hora.</p>
 </div>
 <div style="flex: 1 1 300px; min-width: 0; box-sizing: border-box; background: #E9EDEA; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px">
-<p style="margin: 0; font-size: 14px; letter-spacing: 0.08em; text-transform: uppercase; color: #5A6468">El reto</p>
+<p id="reto" style="margin: 0; scroll-margin-top: 32px; font-size: 14px; letter-spacing: 0.08em; text-transform: uppercase; color: #5A6468">El reto</p>
 <h3 style="margin: 0; font-family: 'Newsreader', Georgia, serif; font-weight: 400; font-size: 24px; line-height: 1.2; font-size: 26px">Tu reto del mes</h3>
 <p style="margin: 0; color: #2F383C; font-size: 16px">La adversidad no avisa: los estoicos se entrenaban antes. Elige una incomodidad voluntaria para las próximas cuatro semanas, pequeña, concreta y tuya, como no quejarte o no entrar a redes en la tarde. Anótala en tu fórmula y cuéntasela a alguien. Si un día fallas, retoma al siguiente. Versión suave: dos semanas. Si retomas el agua fría o el día sin compras, revisa antes sus avisos de salud en las páginas de las semanas 2 y 3.</p>
 </div>
@@ -168,6 +169,7 @@ a:focus-visible,input:focus-visible{outline:2px solid #2F4B52;outline-offset:3px
 <p style="margin: 0; font-size: 14px; letter-spacing: 0.08em; text-transform: uppercase; color: #DCE5E3">Todos los días</p>
 <h2 style="margin: 0; font-family: 'Newsreader', Georgia, serif; font-weight: 300; font-size: clamp(32px, 4.6vw, 52px); line-height: 1.1; letter-spacing: -0.02em; text-wrap: balance">Tu diario esta semana</h2>
 </div>
+<p id="releer" style="margin: 0; scroll-margin-top: 150px; max-width: 680px; font-size: 17px; color: #DCE5E3"><b style="font-weight: 500; color: #FFFFFF">Antes de escribir tu fórmula</b>, relee tu diario de estas semanas: qué prácticas hiciste, en qué días te sirvieron y cuáles dejaste.</p>
 <div style="display: flex; flex-wrap: wrap; gap: 40px 72px">
 <div style="flex: 1 1 320px; min-width: 0; display: flex; flex-direction: column; gap: 12px">
 <h3 style="margin: 0; font-family: 'Newsreader', Georgia, serif; font-weight: 400; font-size: 26px">En la mañana</h3>
