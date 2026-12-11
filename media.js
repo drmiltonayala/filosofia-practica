@@ -32,7 +32,7 @@ var FP_MEDIA = {
       videos: [
         { t: "El corazón se alimenta primero", tipo: "La idea", yt: "SrRreKHc4oU" },
         { t: "Héctor Abad Gómez", tipo: "Una vida", yt: "NQvj6MP2gng" },
-        { t: "Acerca un círculo", tipo: "La práctica", yt: "" },
+        { t: "Acerca un círculo", tipo: "La práctica", yt: "-7Xh0FiVuuU" },
         { t: "Un servicio que cueste algo", tipo: "El reto", yt: "" } ] } ] },
   "semana-3": { temas: [
     { n: 5, titulo: "Mira desde más arriba", mp3: "tema-5.mp3", podcast: "Mira tus problemas desde arriba",
