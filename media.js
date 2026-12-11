@@ -27,7 +27,7 @@ var FP_MEDIA = {
         { t: "El carácter es un oficio", tipo: "La idea", yt: "2Hr7x5kDCd4" },
         { t: "Débora Arango", tipo: "Una vida", yt: "0FalDN52bkw" },
         { t: "Una virtud para hoy", tipo: "La práctica", yt: "-mgnXNS1K3o" },
-        { t: "Treinta segundos de agua fría", tipo: "El reto", yt: "" } ] },
+        { t: "Treinta segundos de agua fría", tipo: "El reto", yt: "VB57-0hU3VE" } ] },
     { n: 4, titulo: "Cuidarte para poder cuidar", mp3: "tema-4.mp3", podcast: "Cuidarte primero para cuidar a otros",
       videos: [
         { t: "El corazón se alimenta primero", tipo: "La idea", yt: "" },
