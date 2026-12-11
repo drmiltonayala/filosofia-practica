@@ -41,7 +41,7 @@ var FP_MEDIA = {
         { t: "Yuri Gagarin", tipo: "Una vida", yt: "" },
         { t: "La visión desde arriba", tipo: "La práctica", yt: "" },
         { t: "Un día sin redes ni noticias", tipo: "El reto", yt: "" } ] },
-    { n: 6, titulo: "Otra idea del éxito", mp3: "", podcast: "Otra idea del éxito",
+    { n: 6, titulo: "Otra idea del éxito", mp3: "tema-6.mp3", podcast: "Otra idea del éxito",
       videos: [
         { t: "La meta que se aleja", tipo: "La idea", yt: "" },
         { t: "Carlos Finlay", tipo: "Una vida", yt: "" },
