@@ -50,7 +50,7 @@ var FP_MEDIA = {
   "semana-4": { temas: [
     { n: 7, titulo: "Tu fórmula para seguir", mp3: "tema-7.mp3", podcast: "Cómo armar tu fórmula al alta",
       videos: [
-        { t: "La fórmula al alta", tipo: "La idea", yt: "" },
+        { t: "La fórmula al alta", tipo: "La idea", yt: "aj5uwxKVTA0" },
         { t: "Marco Aurelio", tipo: "Una vida", yt: "" },
         { t: "Escribe tu fórmula", tipo: "La práctica", yt: "" },
         { t: "Tu reto del mes", tipo: "El reto", yt: "" } ] } ] }
