@@ -35,7 +35,7 @@ var FP_MEDIA = {
         { t: "Acerca un círculo", tipo: "La práctica", yt: "" },
         { t: "Un servicio que cueste algo", tipo: "El reto", yt: "" } ] } ] },
   "semana-3": { temas: [
-    { n: 5, titulo: "Mira desde más arriba", mp3: "", podcast: "Mira tus problemas desde arriba",
+    { n: 5, titulo: "Mira desde más arriba", mp3: "tema-5.mp3", podcast: "Mira tus problemas desde arriba",
       videos: [
         { t: "Aleja el mapa", tipo: "La idea", yt: "" },
         { t: "Yuri Gagarin", tipo: "Una vida", yt: "" },
