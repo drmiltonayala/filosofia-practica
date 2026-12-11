@@ -52,7 +52,7 @@ var FP_MEDIA = {
       videos: [
         { t: "La fórmula al alta", tipo: "La idea", yt: "aj5uwxKVTA0" },
         { t: "Marco Aurelio", tipo: "Una vida", yt: "hDgxgjnMplk" },
-        { t: "Escribe tu fórmula", tipo: "La práctica", yt: "" },
+        { t: "Escribe tu fórmula", tipo: "La práctica", yt: "1xcMcMtZ0B4" },
         { t: "Tu reto del mes", tipo: "El reto", yt: "trXeHKo9eDw" } ] } ] }
 };
 
