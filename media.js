@@ -48,7 +48,7 @@ var FP_MEDIA = {
         { t: "Tres columnas", tipo: "La práctica", yt: "" },
         { t: "Un día sin compras", tipo: "El reto", yt: "" } ] } ] },
   "semana-4": { temas: [
-    { n: 7, titulo: "Tu fórmula para seguir", mp3: "", podcast: "Cómo armar tu fórmula al alta",
+    { n: 7, titulo: "Tu fórmula para seguir", mp3: "tema-7.mp3", podcast: "Cómo armar tu fórmula al alta",
       videos: [
         { t: "La fórmula al alta", tipo: "La idea", yt: "" },
         { t: "Marco Aurelio", tipo: "Una vida", yt: "" },
