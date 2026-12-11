@@ -39,7 +39,7 @@ var FP_MEDIA = {
       videos: [
         { t: "Aleja el mapa", tipo: "La idea", yt: "EPAW0WDpM2Q" },
         { t: "Yuri Gagarin", tipo: "Una vida", yt: "6zAIMpIwEhU" },
-        { t: "La visión desde arriba", tipo: "La práctica", yt: "" },
+        { t: "La visión desde arriba", tipo: "La práctica", yt: "nDTqys-0ttA" },
         { t: "Un día sin redes ni noticias", tipo: "El reto", yt: "" } ] },
     { n: 6, titulo: "Otra idea del éxito", mp3: "tema-6.mp3", podcast: "Otra idea del éxito",
       videos: [
