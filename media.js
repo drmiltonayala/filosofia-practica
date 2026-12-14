@@ -76,6 +76,7 @@ var FP_MEDIA = {
     '.fpm .pod,.fpm-in .pod{background:#E9EDEA;border-radius:14px;padding:18px;display:flex;flex-direction:column;gap:12px}',
     '.fpm .pod p,.fpm-in .pod p{margin:0}',
     '.fpm audio,.fpm-in audio{width:100%;height:48px}',
+    '.fpm .pod p.ia,.fpm-in .pod p.ia{font-size:14px;color:#5A6468}',
     '.fpm .row,.fpm-in .row{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;font-size:15px;color:#4A5559}',
     '.fpm .vel,.fpm-in .vel{min-height:40px;min-width:52px;border:1px solid #9FB0AC;background:#fff;border-radius:999px;font:inherit;color:#1D2327;cursor:pointer}',
     '.fpm .vel[aria-pressed=true],.fpm-in .vel[aria-pressed=true]{background:#2F4B52;color:#fff;border-color:#2F4B52}',
@@ -105,7 +106,8 @@ var FP_MEDIA = {
     if (conTitulo) html += '<p class="eyebrow">Tema ' + t.n + '</p><h3>' + esc(t.titulo) + '</h3>';
     html += '<div class="pod"><p style="font-weight:500">Podcast · ' + esc(t.podcast) + '</p>';
     if (t.mp3) {
-      html += '<audio controls preload="metadata" data-n="' + t.n + '" data-titulo="' + esc(t.podcast) + '" src="audio/' + esc(t.mp3) + '"></audio>' +
+      html += '<p class="ia">Guion revisado por el autor. Voces generadas con inteligencia artificial.</p>' +
+        '<audio controls preload="metadata" data-n="' + t.n + '" data-titulo="' + esc(t.podcast) + '" src="audio/' + esc(t.mp3) + '"></audio>' +
         '<div class="row"><span>Velocidad</span>' +
         ['1', '1.25', '1.5'].map(function (v) { return '<button type="button" class="vel" data-v="' + v + '" aria-pressed="' + (v === '1') + '">' + v.replace('.', ',') + '×</button>'; }).join('') +
         '<a href="audio/' + esc(t.mp3) + '" download>Descargar</a></div>' +
